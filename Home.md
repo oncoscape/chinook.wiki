@@ -7,12 +7,12 @@ A very simple demo introduces you to programming with Chinook.  You will build a
 * Install the latest version of <b><i>R</i></b>. 
 * In the chinook/R-server directory:   
   <pre>R CMD install Chinook</pre>
-* Install the jsonlite and httpuv packages:
+* Start <b>R</b> and install the jsonlite and httpuv packages, both needed by Chinook:
 <pre>R> source("http://bioconductor.org/biocLite.R");
 R> biocLite(c("jsonlite", "httpuv"))
 </pre>
 * Still in <b>R</b>, source and run the supplied script
-<pre>source("runChinook.R")</pre>
+<pre>R> source("runChinook.R")</pre>
 
 The web page depicted above (temporarily removed...) will appear in your browser.
 
