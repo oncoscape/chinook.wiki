@@ -13,7 +13,7 @@ R -f runChinook.R</pre>
 
 The web page depicted above will appear in your browser.
 
-<h3 name="chinookEtymology">Etymology</h3>
+###Etymology
 Our protocol gets its name from the [Chinook
 Jargon](http://en.wikipedia.org/wiki/Chinook_Jargon), a very simple
 trading language - a pidgin or contact language - used in the Pacific
