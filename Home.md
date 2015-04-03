@@ -40,11 +40,3 @@ small number of shared words. Similarly, we seek to create an
 extensive computational environment based upon the exchange of simple
 messages between powerful computational services and visualization
 tools.
-
-## Putting the Chinook Protocol to Work: Loosely Coupled Computational Services and Browser Visualizations
-
-#### A Common Situation (excellent tools, unconnected,  not available to the non-expert programmer)
-![Uncoupled](../images/legoBlocksUnconnected.png)
-
-#### Oncoscape (using the Chinook Protocol)
-![Coupled](../images/legoBlocksConnected.png)
