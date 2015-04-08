@@ -14,5 +14,5 @@ R> biocLite(c("jsonlite", "httpuv"))
 * Still in <b>R</b>, source and run the supplied script
 <pre>R> source("runChinook.R")</pre>
 
-The web page depicted above (temporarily removed...) will appear in your browser.
+Run this demo webapp by clicking [here.](http://chinookDemo1.sttrcancer.org)
 
