@@ -1,4 +1,6 @@
-A very simple demo introduces you to programming with Chinook.  You will build and run a server on your local machine, then communicate with it from your web browser.  The server "summons" your browser to make contact with it, after which the browser loads the HTML, CSS and Javascript code the server is configured to provide.  This code includes the Javascript functions which create a websocket connection back to the server.  
+A very simple demo introduces you to programming with Chinook.  You will build and run a server on your local machine, then communicate with it from your web browser.  The server "summons" your browser to make contact with it, after which the browser loads the HTML, CSS and Javascript code the server is configured to provide.  This code includes the Javascript functions which create a websocket connection back to the server.  Messages pass back and forth between server and browser in response to your button click. 
+
+Run an instance of this demo webapp by clicking [here.](http://chinookDemo1.sttrcancer.org)
 
 ### To Build
 * Clone this repository
@@ -12,6 +14,3 @@ R> biocLite(c("jsonlite", "httpuv"))
 </pre>
 * Still in <b>R</b>, source and run the supplied script
 <pre>R> source("runChinook.R")</pre>
-
-Run this demo webapp by clicking [here.](http://chinookDemo1.sttrcancer.org)
-
