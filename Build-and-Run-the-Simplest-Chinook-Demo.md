@@ -6,7 +6,7 @@ Run an instance of this demo webapp by clicking [here.](http://chinookDemo1.sttr
 * Clone this repository
 * Install the latest version of <b><i>R</i></b>. 
 
-* Start <b>R</b> and install the jsonlite and httpuv packages, both needed by Chinook:
+* Start <b>R</b> and install the jsonlite, httpuv and Rcpp packages, all needed by Chinook:
 <pre>R> source("http://bioconductor.org/biocLite.R");
 R> biocLite(c("jsonlite", "httpuv", "Rcpp"))
 * In the chinook-master/R-server directory, install the Chinook package (for linux or macos users):   
