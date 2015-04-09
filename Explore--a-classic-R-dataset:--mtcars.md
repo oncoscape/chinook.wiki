@@ -13,3 +13,18 @@ The two simple features demonstrated here
   * linking views by sending selections between them
 
 enable the a large and rich range of exploratory data analysis capabilities.  
+
+### To Build
+* Clone this repository
+* Install the latest version of <b><i>R</i></b>. 
+
+* Start <b>R</b> and install the jsonlite, httpuv and Rcpp packages, all needed by Chinook and this demo:
+<pre>R> source("http://bioconductor.org/biocLite.R");
+R> biocLite(c("jsonlite", "httpuv", "Rcpp"))
+* In the chinook-master/R-server directory, install the ModelMPG package (for linux or macos users):   
+  <pre>R CMD INSTALL ModelMPG/ </pre>
+or if you prefer, within an R session (this is the best option for Windows users):
+  <pre>install.packages("ModelMPG", type="source", repos=NULL)
+</pre>
+* Still in <b>R</b>, source and run the supplied script
+<pre>R> source("runModelMPG.R")</pre>
